@@ -69,7 +69,12 @@ make test       # type check and unit tests
 make e2e        # the window in Chromium (mouse and touch)
 ```
 
-Manual: English, polski. The demo firmware's sources
+The browser of `make e2e` is found by View-Shell's `chromiumPath`
+(`src/view-shell/tools/chromium.mjs`): the one of `VIEW_CHROMIUM` (the family's variable),
+`BUILD_VIEW_CHROMIUM` or `START_VIEW_CHROMIUM`, else playwright-core's own, else the newest
+installed in `~/.cache/ms-playwright`.
+
+Manual: English, polski. The manual test plan (in Polish): docs/testy-manualne.md. The demo firmware's sources
 and the script that builds it (needs `arm-none-eabi-gcc`) are in `test/fixtures`; its two
 builds are in `demo/`. The other programs the tests read are built by the scripts beside it:
 `cases.sh` (an STM32Cube project's script, LTO, `-gz`), `cxx.sh` (C++23 with exceptions and
