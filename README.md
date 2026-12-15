@@ -6,7 +6,7 @@ file (with its DWARF), the link map of GNU ld, ninja's log and the build's log; 
 nothing, calls no other tool. One of the
 View family (the window follows its interface manifest); Polish and English.
 
-!The window with the demo firmware
+![The window with the demo firmware](img/okno.png)
 
 - **Memory**: the build as a tree (memory region → output section → module → object →
   symbol), drawn as a map of rectangles and listed as a table that sorts. Every byte of a
@@ -51,6 +51,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Build-V
 | macOS (Apple silicon) | `build-view-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
 
 Start View installs and starts it too.
+
+The manual as PDF:
+[Build-View-manual.pdf](https://github.com/ArkadiuszRaj/Build-View-release/releases/latest/download/Build-View-manual.pdf),
+[Build-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/Build-View-release/releases/latest/download/Build-View-podrecznik.pdf).
 
 ## Updates
 
