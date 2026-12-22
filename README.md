@@ -48,7 +48,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Build-V
 | Windows, portable | `build-view-<version>-win64.zip` | unzip anywhere, run `build-view.exe` |
 | Debian, Ubuntu | `build-view_<version>_amd64.deb` | `sudo apt install ./build-view_<version>_amd64.deb`; the menu entry, `build-view` on the command line |
 | any Linux | `build-view-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `build-view-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `build-view-<version>-macos-arm64.zip` | Build View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 Start View installs and starts it too.
 
